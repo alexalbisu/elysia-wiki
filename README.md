@@ -1,5 +1,7 @@
 # Elysia wiki
 
+<img src="images/banner.jpg" alt="A clifftop road leading to Bhasun City at golden hour, with farm fields around its walls, Emberfall Rise glowing to the left and a thin line of sea beyond" width="100%">
+
 ## The heroes of The Crucible
 
 <table>
